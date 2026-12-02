@@ -342,8 +342,10 @@ btn-outline {
   background-repeat: no-repeat;
 }
 .skills-grid {
-  position: relative;
-  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 colunas, uma ao lado da outra */
+  gap: 1.5rem;
+  margin-top: 1.5rem;
 }
 
 .skill-box {
