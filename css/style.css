@@ -331,10 +331,8 @@ btn-outline {
   padding: 5rem 0;
   background-image: linear-gradient(
       to right,
-      rgba(255, 255, 255, 0.72) 0%,
-      rgba(255, 255, 255, 0.72) 35%,
-      rgba(255, 255, 255, 0.80) 70%,
-      #ffffff 100%
+      rgba(255, 255, 255, 0.88),
+      rgba(255, 255, 255, 0.88)
     ),
     url("../images/sobre-code-bg2.jpg");
   background-size: cover;
